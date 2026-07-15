@@ -7,3 +7,6 @@ A branch develop organiza a integração das alterações.
 As mudanças passam por code review antes de serem incorporadas.# Sobre o projeto
 
 Este projeto ensina Git para pessoas que estão começando.
+## Revisão
+
+Alterações revisadas após merge da develop.
